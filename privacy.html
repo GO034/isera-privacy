@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="iSera - Gizlilik Politikasi / Privacy Policy / Politica de Privacidad">
+<title>iSera - Gizlilik Politikasi</title>
+<style>
+:root {
+  --bg: #f5f5f0;
+  --text: #2e3d2c;
+  --accent: #b87333;
+  --muted: #7a8e6a;
+  --border: #d6e3d1;
+  --card: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1a2017;
+    --text: #d6e3d1;
+    --accent: #c28149;
+    --muted: #7a8e6a;
+    --border: #3b4236;
+    --card: #2a3226;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  margin: 0;
+  padding: 32px 16px;
+}
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  background: var(--card);
+  padding: 32px 28px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+h1 {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  margin-top: 0;
+  margin-bottom: 4px;
+}
+h2 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  margin-top: 36px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 6px;
+}
+h3 {
+  font-size: 17px;
+  margin-top: 24px;
+  color: var(--accent);
+}
+.lang-switch {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+.lang-switch a {
+  color: var(--accent);
+  text-decoration: none;
+  border: 1px solid var(--border);
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+.lang-switch a:hover { background: var(--bg); }
+.meta {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 14px;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 8px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th {
+  background: var(--bg);
+  font-weight: 600;
+}
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+a { color: var(--accent); }
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 48px 0;
+}
+.contact {
+  background: var(--bg);
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 24px;
+}
+@media (max-width: 600px) {
+  .wrap { padding: 22px 18px; }
+  h1 { font-size: 24px; }
+  h2 { font-size: 20px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="lang-switch">
+<a href="#tr">Turkce</a>
+<a href="#en">English</a>
+<a href="#es">Espanol</a>
+</div>
+
+<section id="tr">
+<h1>iSera Gizlilik Politikasi</h1>
+<p class="meta">Son guncelleme: 25 Nisan 2026 - Yururluk: App Store yayin tarihi</p>
+
+<h2>1. Tanim ve Taraf Bilgileri</h2>
+<p>iSera ("Uygulama"), bireysel kullanim icin tasarlanmis bir mental wellness ve refakatci uygulamasidir. Uygulama icindeki bilge mentor karakter "Sera" kullanicilarla Sokratik diyalog tarziyla sohbet eder; ruh hali takibi, gunluk giris ve haftalik trend ozeti sunar.</p>
+<p><strong>Veri sorumlusu:</strong> Oktay Guven - oktayriding@gmail.com - Turkiye Cumhuriyeti</p>
+<p>Bu politika 6698 Sayili Kisisel Verilerin Korunmasi Kanunu (KVKK), AB Genel Veri Koruma Tuzugu (GDPR) ve Apple App Store gereksinimleri ile uyumludur.</p>
+
+<h2>2. Toplanan Veri Kategorileri</h2>
+
+<h3>2.1. Cihazda Yerel Olarak Saklanan Veri (Sunucu Disi)</h3>
+<p>Bu veriler yalniz cihazinizda AsyncStorage ve expo-secure-store ile saklanir; iSera sunuculari yoktur.</p>
+<table>
+<tr><th>Veri Turu</th><th>Saklama</th><th>Amac</th></tr>
+<tr><td>Profil (ad, dogum tarihi, hatirlatici, tema, dil, haptik)</td><td>AsyncStorage</td><td>Temel calisma</td></tr>
+<tr><td>Gunluk giris (duygu, beden, zihin, not)</td><td>AsyncStorage</td><td>Ruh hali takibi</td></tr>
+<tr><td>Sera sohbet gecmisi</td><td>AsyncStorage (gun bazli)</td><td>Sohbet devamliligi</td></tr>
+<tr><td>Anthropic API anahtari (kullanicinin)</td><td>expo-secure-store</td><td>AI sohbet</td></tr>
+</table>
+<p>Uygulamayi sildigininizde tum bu veriler kalici silinir.</p>
+
+<h3>2.2. Ucuncu Taraflara Gonderilen Veri</h3>
+
+<p><strong>Anthropic (Sera AI):</strong> Kullanici kendi API anahtarini girip mesaj gonderdiginde - profil ozeti, son giris ozetleri, mesaj metni, son 10 mesaj. Yasal dayanak: acik riza. Politika: <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a></p>
+
+<p><strong>RevenueCat (Abonelik):</strong> Plus/Premium satin alindiginda - Apple anonymous user ID, satin alma receipt, urun ID, tarih. Yasal dayanak: sozlesme. Politika: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></p>
+
+<p><strong>Apple (App Store):</strong> Uygulama indirme, satin alma. Apple ID, odeme yontemi (Apple'da). Politika: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></p>
+
+<p><strong>Sentry (Hata raporlama):</strong> Beklenmedik hatada - anonim cihaz ID, hata mesaji, stack trace, OS surumu, app surumu, bellek. <strong>Gonderilmeyen:</strong> email, IP, kullanici icerigi, sohbet, profil. Yasal dayanak: mesru menfaat. Saklama: 90 gun. KVKK uyumu icin PII gonderimi varsayilan kapali. Politika: <a href="https://sentry.io/privacy/">sentry.io/privacy</a></p>
+
+<h2>3. Toplanmayan Veriler</h2>
+<ul>
+<li>IP adresi, GPS konum</li>
+<li>Kamera, mikrofon, kontaklar</li>
+<li>Reklam ID'leri (IDFA / GAID)</li>
+<li>Saglik verileri (HealthKit / Google Fit)</li>
+<li>Sosyal medya hesaplari</li>
+<li>Cerez veya tarayici izleyiciler</li>
+</ul>
+
+<h2>4. Saklama Sureleri</h2>
+<table>
+<tr><th>Veri</th><th>Sure</th></tr>
+<tr><td>Cihazdaki giris kayitlari</td><td>Kullanici silmedikce</td></tr>
+<tr><td>Sera sohbet</td><td>Ayni gun (ertesi gun otomatik)</td></tr>
+<tr><td>Anthropic API anahtari</td><td>Kullanici silmedikce</td></tr>
+<tr><td>RevenueCat abonelik</td><td>Aktif + 5 yil</td></tr>
+<tr><td>Sentry hata kaydi</td><td>90 gun</td></tr>
+</table>
+
+<h2>5. Kullanici Haklariniz (KVKK m. 11 / GDPR m. 15-22)</h2>
+<ul>
+<li><strong>Erisim:</strong> Profil > Veri ve gizlilik > "Tum verimi goruntule"</li>
+<li><strong>Tasinabilirlik:</strong> Profil > Veri ve gizlilik > "Verimi paylas" (JSON)</li>
+<li><strong>Silme / unutulma:</strong> Profil > Veri ve gizlilik > "Tum verimi sil" veya uygulamayi cihazdan sil</li>
+<li><strong>Duzeltme:</strong> Profil ekraninda her ogeyi duzenleyebilirsiniz</li>
+<li><strong>Itiraz:</strong> oktayriding@gmail.com</li>
+<li><strong>Sikayet:</strong> KVKK Kurumu (kvkk.gov.tr) veya yerel veri koruma otoritesi</li>
+</ul>
+
+<h2>6. Cocuklarin Gizliligi</h2>
+<p>iSera 17+ yas hedeflidir. 17 yas altindaki kullanicilarin uygulamayi kullanmasini onermiyoruz.</p>
+
+<h2>7. Veri Guvenligi</h2>
+<ul>
+<li>API anahtarlari iOS Keychain / Android Keystore'da</li>
+<li>Tum trafik HTTPS</li>
+<li>Sentry'de PII varsayilan kapali</li>
+<li>Ihlal durumunda 72 saat icinde KVKK + etkilenen kullanicilara bildirim</li>
+</ul>
+
+<h2>8. Politika Degisiklikleri</h2>
+<p>Degisiklik durumunda "Son guncelleme" tarihi guncellenir; onemli degisiklikler app icinde duyurulur.</p>
+
+<h2>9. Iletisim</h2>
+<div class="contact">
+<strong>Email:</strong> oktayriding@gmail.com<br>
+<strong>Konu:</strong> "iSera Gizlilik Politikasi"<br>
+<strong>Yanit suresi:</strong> 30 gun (KVKK m. 13/2)
+</div>
+</section>
+
+<hr>
+
+<section id="en">
+<h1>iSera Privacy Policy</h1>
+<p class="meta">Last updated: 25 April 2026 - Effective: App Store release date</p>
+
+<h2>1. Introduction</h2>
+<p>iSera is a personal mental wellness and companion app. The in-app character "Sera" engages users in Socratic dialogue; the app also offers mood logging, daily journal, and weekly trends.</p>
+<p><strong>Data controller:</strong> Oktay Guven - oktayriding@gmail.com - Republic of Turkey</p>
+<p>This policy complies with KVKK (Turkey), GDPR (EU), and Apple App Store requirements.</p>
+
+<h2>2. Data We Collect</h2>
+
+<h3>2.1. Stored Locally on Device (No Servers)</h3>
+<table>
+<tr><th>Data</th><th>Storage</th><th>Purpose</th></tr>
+<tr><td>Profile (name, birth date, reminder, theme, language, haptic)</td><td>AsyncStorage</td><td>Core function</td></tr>
+<tr><td>Daily entries (mood, body, mind, note)</td><td>AsyncStorage</td><td>Mood tracking</td></tr>
+<tr><td>Sera chat history</td><td>AsyncStorage (resets daily)</td><td>Continuity</td></tr>
+<tr><td>Anthropic API key (yours)</td><td>expo-secure-store</td><td>AI conversations</td></tr>
+</table>
+
+<h3>2.2. Sent to Third Parties</h3>
+<p><strong>Anthropic:</strong> Profile summary + entries + current message + last 10 messages, only when you provide your API key and send a message. <a href="https://www.anthropic.com/legal/privacy">Privacy</a></p>
+<p><strong>RevenueCat:</strong> Apple anonymous user ID, purchase receipt, product ID, date - for subscription validation. <a href="https://www.revenuecat.com/privacy">Privacy</a></p>
+<p><strong>Apple:</strong> Apple ID, payment method (held by Apple) for App Store / IAP. <a href="https://www.apple.com/legal/privacy/">Privacy</a></p>
+<p><strong>Sentry:</strong> Anonymous device ID, error message, stack trace, OS/app version. Not sent: email, IP, content, profile. Retention: 90 days. PII transmission disabled by default. <a href="https://sentry.io/privacy/">Privacy</a></p>
+
+<h2>3. Data NOT Collected</h2>
+<ul>
+<li>IP, location, camera, microphone, contacts</li>
+<li>Advertising IDs (IDFA / GAID)</li>
+<li>Health data (HealthKit / Google Fit)</li>
+<li>Social media accounts, cookies, trackers</li>
+</ul>
+
+<h2>4. Retention</h2>
+<p>On-device data: until you delete. Sera chat: same day. RevenueCat: subscription + 5 years. Sentry: 90 days.</p>
+
+<h2>5. Your Rights (KVKK Art. 11 / GDPR Art. 15-22)</h2>
+<p>Access, portability, erasure, rectification, objection - all exercisable via Profile > Data & privacy. Lodge complaint with KVKK Authority (Turkey) or your local DPA (EU).</p>
+
+<h2>6. Children's Privacy</h2>
+<p>iSera is for users 17+. Data of users under 17 will be deleted on request.</p>
+
+<h2>7. Security</h2>
+<p>Keychain/Keystore for API keys, HTTPS for all traffic, PII off in Sentry by default. Breaches reported to KVKK Authority within 72 hours.</p>
+
+<h2>8. Changes</h2>
+<p>Material changes will be announced in-app. The "Last updated" date is updated.</p>
+
+<h2>9. Contact</h2>
+<div class="contact">
+<strong>Email:</strong> oktayriding@gmail.com<br>
+<strong>Subject:</strong> "iSera Privacy Policy"<br>
+<strong>Response:</strong> 30 days (KVKK Art. 13/2)
+</div>
+</section>
+
+<hr>
+
+<section id="es">
+<h1>iSera Politica de Privacidad</h1>
+<p class="meta">Ultima actualizacion: 25 abril 2026 - Vigencia: Fecha de lanzamiento</p>
+
+<h2>1. Introduccion</h2>
+<p>iSera es una app de bienestar mental y compania para uso personal. El personaje "Sera" mantiene dialogos socraticos; la App ofrece registro de animo, diario y tendencias semanales.</p>
+<p><strong>Responsable:</strong> Oktay Guven - oktayriding@gmail.com - Republica de Turquia</p>
+<p>Cumple KVKK (Turquia), GDPR (UE) y App Store.</p>
+
+<h2>2. Datos Recopilados</h2>
+
+<h3>2.1. Almacenados Localmente</h3>
+<p>Solo en tu dispositivo. iSera no opera servidores propios.</p>
+<ul>
+<li>Perfil (nombre, fecha nacimiento, recordatorio, tema, idioma, vibracion)</li>
+<li>Entradas diarias (emocion, cuerpo, mente, nota)</li>
+<li>Historial de Sera (reinicio diario)</li>
+<li>Clave API de Anthropic (tuya, en Keychain)</li>
+</ul>
+
+<h3>2.2. Enviados a Terceros</h3>
+<p><strong>Anthropic:</strong> resumen de perfil, entradas, mensaje actual, ultimos 10 mensajes - solo si proporcionas tu clave. <a href="https://www.anthropic.com/legal/privacy">Privacidad</a></p>
+<p><strong>RevenueCat:</strong> Apple anonymous user ID, recibo, ID de producto. <a href="https://www.revenuecat.com/privacy">Privacidad</a></p>
+<p><strong>Apple:</strong> Apple ID, metodo de pago. <a href="https://www.apple.com/legal/privacy/">Privacidad</a></p>
+<p><strong>Sentry:</strong> ID anonimo, mensaje de error, stack trace. No: email, IP, contenido. Retencion: 90 dias. <a href="https://sentry.io/privacy/">Privacidad</a></p>
+
+<h2>3. Datos NO Recopilados</h2>
+<p>IP, ubicacion GPS, camara, microfono, contactos, IDFA/GAID, datos de salud, redes sociales, cookies.</p>
+
+<h2>4. Tus Derechos</h2>
+<p>Acceso, portabilidad, supresion, rectificacion, oposicion - ejercibles desde Perfil > Datos y privacidad. Reclamacion ante autoridad: KVKK (Turquia) o tu autoridad local de proteccion de datos (UE).</p>
+
+<h2>5. Privacidad Infantil</h2>
+<p>iSera es para usuarios de 17+ anos.</p>
+
+<h2>6. Seguridad</h2>
+<p>Keychain/Keystore, HTTPS, PII de Sentry desactivado por defecto.</p>
+
+<h2>7. Cambios</h2>
+<p>Cambios significativos se anuncian en la App.</p>
+
+<h2>8. Contacto</h2>
+<div class="contact">
+<strong>Email:</strong> oktayriding@gmail.com<br>
+<strong>Asunto:</strong> "iSera Politica de Privacidad"<br>
+<strong>Tiempo:</strong> 30 dias (KVKK Art. 13/2)
+</div>
+</section>
+
+</div>
+</body>
+</html>
